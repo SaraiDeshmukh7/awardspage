@@ -230,3 +230,25 @@ collections:
               - { name: photo, label: Photo, widget: image, required: false }
               - { name: text, label: Text, widget: text, required: false }
               - { name: name, label: Person's name, widget: string, required: false }
+  - name: climate
+    label: Carbon footprint page
+    editor:
+      preview: false
+    files:
+      - name: climate
+        label: Carbon footprint page
+        file: content/climate.json
+        format: json
+        fields:
+          - { name: schools, label: Schools engaged so far, widget: number, value_type: int, min: 0, required: false, hint: The counter shows on the page once you enter a number. }
+          - name: gallery
+            label: Picture gallery
+            label_singular: Picture
+            widget: list
+            required: false
+            summary: "{{fields.title}}"
+            thumbnail: photo
+            hint: Drag to reorder. The gallery shows on the page once you add a picture.
+            fields:
+              - { name: photo, label: Picture, widget: image, required: false }
+              - { name: title, label: Title, widget: string, required: false }

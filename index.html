@@ -25,16 +25,17 @@
   @media (hover:hover) {
     .filters button:hover { background:var(--green); color:#fff; }
   }
-  .grid { display:flex; flex-direction:column; gap:22px; }
+  .grid { display:flex; flex-direction:column; }
   .grid[hidden] { display:none; }
-  .entry { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:32px; background:var(--mint); border-radius:22px; padding:22px; }
-  .shot { display:block; background:#E8F5F0; border-radius:14px; overflow:hidden; }
+  .entry { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:40px; align-items:center; padding:36px 0; border-bottom:1px solid var(--green); }
+  .entry:first-child { border-top:1px solid var(--green); }
+  .shot { display:block; background:#fff; border:2px solid #fff; border-radius:20px; box-shadow:0 1px 5px rgba(0,0,0,.28); overflow:hidden; }
   .shot img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; }
-  h2 { font-size:1.35rem; margin-top:14px; overflow-wrap:anywhere; }
+  .words { text-align:center; min-width:0; }
+  h2 { font-size:1.35rem; margin-bottom:12px; overflow-wrap:anywhere; }
   .desc { margin:0; color:var(--deep); white-space:pre-line; overflow-wrap:anywhere; }
   .empty { margin:0; }
-  footer { border-top:1.5px solid var(--green); }
-  footer .wrap { padding-block:22px 32px; font-size:.9rem; }
+  footer .wrap { padding-block:0 32px; font-size:.9rem; }
   @media (max-width:640px) {
     body { font-size:15px; }
     .wrap { padding-inline:20px; }
@@ -42,15 +43,9 @@
     h1 { font-size:2.5rem; margin-top:28px; }
     .filters { gap:8px; margin-bottom:20px; }
     .filters button { min-width:0; font-size:15px; padding:0 20px; }
-    .grid { gap:14px; }
-    .entry { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px; padding:12px; border-radius:18px; }
-    .shot { border-radius:10px; }
-    h2 { font-size:1.05rem; margin-top:8px; }
-    .desc { font-size:.9rem; line-height:1.5; }
-  }
-  @media (max-width:420px) {
-    .entry { gap:12px; }
-    .entry .desc { font-size:14px; line-height:1.5; }
+    .entry { grid-template-columns:minmax(0,1fr); gap:16px; padding:24px 0; }
+    h2 { font-size:1.15rem; margin-bottom:8px; }
+    .desc { font-size:14px; line-height:1.55; }
   }
   @media (max-width:360px) {
     .filters button { font-size:14px; padding:0 14px; }
@@ -61,7 +56,7 @@
 <header>
   <div class="wrap">
     <a href="https://www.sarai.quest/">← sarai.quest</a>
-    <h1>My awards and recognition. <span aria-hidden="true">✦</span></h1>
+    <h1>My awards and recognition.</h1>
   </div>
 </header>
 <main class="wrap">
@@ -82,11 +77,11 @@ const src = p => /^https?:/.test(p) ? p : String(p).replace(/^\/+/, '');
   const items = (data?.items || []).filter(x => x?.title);
   if (!items.length) { grid.append(el('p', { className: 'empty', textContent: 'Coming soon.' })); return; }
   items.forEach(x => grid.append(el('article', { className: 'entry' },
-    el('div', {},
-      x.photo && el('a', { className: 'shot', href: src(x.photo), target: '_blank', rel: 'noopener' },
-        el('img', { src: src(x.photo), alt: x.title, loading: 'lazy' })),
-      el('h2', { textContent: x.title })),
-    el('p', { className: 'desc', textContent: x.description || '' }))));
+    x.photo ? el('a', { className: 'shot', href: src(x.photo), target: '_blank', rel: 'noopener' },
+      el('img', { src: src(x.photo), alt: x.title, loading: 'lazy' })) : el('div'),
+    el('div', { className: 'words' },
+      el('h2', { textContent: x.title }),
+      el('p', { className: 'desc', textContent: x.description || '' })))));
 });
 const buttons = document.querySelectorAll('.filters button');
 buttons.forEach(b => b.addEventListener('click', () => buttons.forEach(o => {
