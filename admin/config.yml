@@ -176,3 +176,20 @@ collections:
             required: false
             hint: A Canva link ending in /watch or /view, or a YouTube or Google Drive link.
             pattern: ['^(?!.*/edit).*$', 'Change /edit at the end to /watch, and check that visitors can only view.']
+  - name: dpdp
+    label: DPDP page
+    editor:
+      preview: false
+    files:
+      - name: dpdp
+        label: DPDP page
+        file: content/dpdp.json
+        format: json
+        fields:
+          - { name: hospitals_live, label: Hospitals live, widget: number, value_type: int, min: 0, required: false }
+          - name: video_url
+            label: Explainer video link
+            widget: string
+            required: false
+            hint: A Canva link ending in /watch or /view, or a YouTube or Google Drive link.
+            pattern: ['^(?!.*/edit).*$', 'Change /edit at the end to /watch, and check that visitors can only view.']
