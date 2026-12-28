@@ -191,7 +191,7 @@ collections:
             label: Explainer video link
             widget: string
             required: false
-            hint: A Canva link ending in /watch or /view, or a YouTube or Google Drive link.
+            hint: Leave empty to keep the uploaded video. A Canva, YouTube or Google Drive link here replaces it.
             pattern: ['^(?!.*/edit).*$', 'Change /edit at the end to /watch, and check that visitors can only view.']
           - name: testimonials
             label: Testimonials
