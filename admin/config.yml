@@ -73,7 +73,7 @@ collections:
         format: json
         fields:
           - { name: badge, label: Badge above the title, widget: string, required: false }
-          - { name: title, label: Title, widget: text }
+          - { name: title, label: Title, widget: text, required: false }
           - { name: tagline, label: Line under the title, widget: text, required: false }
           - { name: question_title, label: Section 1 title, widget: string, required: false }
           - { name: research_question, label: Research question, widget: text, required: false }
@@ -84,6 +84,7 @@ collections:
             label: The research explained
             label_singular: Block
             widget: list
+            required: false
             summary: "{{fields.heading}}"
             fields:
               - { name: heading, label: Heading, widget: string, required: false }
@@ -94,6 +95,7 @@ collections:
             label: Recording protocol steps
             label_singular: Step
             widget: list
+            required: false
             summary: "{{fields.title}}"
             fields:
               - { name: title, label: Title, widget: string, required: false }
@@ -102,6 +104,7 @@ collections:
             label: Setup photos
             label_singular: Photo
             widget: list
+            required: false
             summary: "{{fields.caption}}"
             thumbnail: image
             fields:
@@ -112,6 +115,7 @@ collections:
             label: Data analysis steps
             label_singular: Step
             widget: list
+            required: false
             summary: "{{fields.title}}"
             fields:
               - { name: title, label: Title, widget: string, required: false }
@@ -122,6 +126,7 @@ collections:
             label: Headline numbers
             label_singular: Number
             widget: list
+            required: false
             summary: "{{fields.number}} {{fields.text}}"
             fields:
               - { name: number, label: Number, widget: string, required: false }
@@ -131,6 +136,7 @@ collections:
             label: Results table rows
             label_singular: Row
             widget: list
+            required: false
             summary: "{{fields.id}}"
             fields:
               - { name: id, label: Participant, widget: string, required: false }
@@ -142,6 +148,7 @@ collections:
             label: Graphs
             label_singular: Graph
             widget: list
+            required: false
             summary: "{{fields.title}}"
             thumbnail: image
             fields:
@@ -157,6 +164,7 @@ collections:
             label: Lab entries
             label_singular: Entry
             widget: list
+            required: false
             summary: "{{fields.label}}"
             fields:
               - { name: label, label: Entry title (e.g. Entry 1), widget: string, required: false }
