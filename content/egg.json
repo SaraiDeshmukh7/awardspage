@@ -1,30 +1,8 @@
 {
   "badge": "Accepted for INSEF National Fair",
-  "title": "Listening to the stomach",
-  "tagline": "Can a portable eight-channel recorder pick up the stomach's slow electrical rhythm before and after a meal?",
+  "title": "Feasibility of an Eight-Channel Portable Electrogastrography System for Measuring Fasted and Postprandial Gastric Electrical Activity",
+  "tagline": "An exploratory study by Sarai Deshmukh",
   "video_url": "",
-  "video_caption": "My explainer video",
-  "story": [
-    {
-      "label": "Entry 01",
-      "heading": "Arriving at Stanford",
-      "text": "[Write here: why you went, what the first days felt like.]",
-      "caption": "[Photo caption]"
-    },
-    {
-      "label": "Entry 02",
-      "heading": "Where the idea started",
-      "text": "[Write here: what made you curious about the stomach's signals.]",
-      "caption": "[Photo caption]"
-    },
-    {
-      "label": "Entry 03",
-      "heading": "What I took home",
-      "text": "[Write here: a moment, a person or a lesson that stayed with you.]",
-      "caption": "[Photo caption]"
-    }
-  ],
-  "question_text": "Your stomach produces a slow electrical rhythm, commonly about three waves a minute. Electrogastrography (EGG) listens for it through electrodes on the skin. The signal is tiny and easily disturbed by breathing and movement, so my first question was whether I could record something usable at all.",
   "method": [
     {
       "title": "Fast",
@@ -88,6 +66,49 @@
       "caption": "Peak frequency, power ratio and usable data for every participant and channel."
     }
   ],
-  "caveat": "This is an early feasibility study with three participants, one session each, and no reference instrument. It cannot prove that the peaks came from the stomach, and it is not a medical test. Power after the meal did not rise consistently.",
-  "next": "Fix the electrode placement template, measure contact impedance and motion, repeat sessions for each person and compare against an established EGG system."
+  "question_title": "Research question",
+  "research_question": "Can an eight-channel portable surface biopotential recorder obtain analyzable abdominal electrical signals, and do their frequency spectra differ between the fasted state and after a meal?",
+  "hypothesis": "Hypothesis: after a standardized meal there will be more power in the gastric slow-wave band (2 to 4 cycles a minute) and a small shift in the dominant frequency.",
+  "research_title": "The research",
+  "research": [
+    {
+      "heading": "Why the stomach",
+      "text": "The stomach makes rhythmic electrical waves, called slow waves, that organise the timing and direction of its activity. In adults they usually repeat about three times a minute.\n\nElectrogastrography (EGG) picks up these low-frequency signals with electrodes on the skin of the abdomen, so nothing has to go inside the body. An EGG trace shows rhythm. It does not directly measure how hard the stomach contracts, how fast it empties or how digestion is going."
+    },
+    {
+      "heading": "Why it is hard",
+      "text": "The signal that reaches the skin is tiny. Breathing, body movement, muscle activity, a loose electrode or slow baseline drift can all bury it or imitate it. A clear record of what was kept, what was thrown away and why matters as much as the result itself."
+    },
+    {
+      "heading": "What I set up",
+      "text": "I used an eight-channel Mentalab Explore recorder with pre-gelled 3M Red Dot electrodes arranged on a sheet of Tegaderm film, all sharing one reference. Eight channels show whether a rhythm appears across several positions and make a badly connected channel easier to spot.\n\nThe contribution is in how the pieces fit together: portable hardware, a meal-based protocol, checks on every channel and an analysis whose steps can be inspected."
+    },
+    {
+      "heading": "How I analysed it",
+      "text": "Signals were recorded at 250 samples per second. Each recording was screened for clipping (the amplifier hitting its limit), reduced to 10 samples per second and filtered to keep 0.015 to 0.15 Hz, which is 0.9 to 9 cycles a minute. Welch power spectral density then showed which frequencies were strongest before and after the meal."
+    }
+  ],
+  "setup_title": "Method and setup",
+  "results_title": "Results",
+  "results_text": "Of four attempted sessions, three were kept; one was set aside because 88.2% of its samples were saturated. After the meal, the dominant frequency fell in the 2 to 4 cycles-a-minute band in 7 of 8 channels for one participant and 8 of 8 for another, but in none for the third.\n\nThe change in power after the meal varied between people, so a rise was not consistently shown. With three participants and no reference instrument, the study shows that these signals can be recorded and analysed, not that the peaks come from the stomach.",
+  "lab_title": "My time at the Coleman Lab, Stanford University",
+  "lab_caption": "[Photo caption]",
+  "story": [
+    {
+      "label": "Entry 01",
+      "heading": "Arriving at the lab",
+      "text": "[Write here: how you got there and what the first days felt like.]"
+    },
+    {
+      "label": "Entry 02",
+      "heading": "Where the idea started",
+      "text": "[Write here: what made you curious about the stomach's signals.]"
+    },
+    {
+      "label": "Entry 03",
+      "heading": "What I took home",
+      "text": "[Write here: a moment, a person or a lesson that stayed with you.]"
+    }
+  ],
+  "video_title": "Explainer video"
 }
