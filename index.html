@@ -77,7 +77,7 @@ const src = p => /^https?:/.test(p) ? p : String(p).replace(/^\/+/, '');
   const items = (data?.items || []).filter(x => x?.title);
   if (!items.length) { grid.append(el('p', { className: 'empty', textContent: 'Coming soon.' })); return; }
   items.forEach(x => grid.append(el('article', { className: 'entry' },
-    x.photo ? el('a', { className: 'shot', href: src(x.photo), target: '_blank', rel: 'noopener' },
+    x.photo ? el('div', { className: 'shot' },
       el('img', { src: src(x.photo), alt: x.title, loading: 'lazy' })) : el('div'),
     el('div', { className: 'words' },
       el('h2', { textContent: x.title }),
