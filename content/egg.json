@@ -31,17 +31,12 @@
     {
       "image": "/images/uploads/egg-signal.webp",
       "title": "Raw and filtered signal",
-      "caption": "Example from participant P2, channel 1: raw and 0.015–0.15 Hz filtered signals. Shading identifies the fasted, excluded meal and postprandial intervals."
+      "caption": "Participant P2, channel 1. Top: the raw signal, which drifts slowly. Bottom: what is left after band-pass filtering. Green is fasted, grey is the meal and orange is after it. The large bursts during the meal are movement artifact, which is why that interval was excluded."
     },
     {
       "image": "/images/uploads/egg-spectra.webp",
       "title": "Fasted and fed spectra",
-      "caption": "Mean fasted vs. postprandial power spectra across channels, by participant, with min–max range shaded. Gray band = 2–4 cpm gastric slow-wave range."
-    },
-    {
-      "image": "/images/uploads/egg-heatmaps.webp",
-      "title": "Channel by channel",
-      "caption": "(a) Fasted dominant frequency; (b) postprandial dominant frequency; (c) postprandial-to-fasted band-power ratio; (d) usable data under the clipping screen."
+      "caption": "One panel per participant. Green is fasted, orange is after the meal, and a higher line means more power at that frequency. The grey strip is 2–4 cpm (0.033–0.067 Hz). P2 and P3 show an orange bump inside the strip; P1 does not."
     }
   ],
   "question_title": "Research question",
@@ -68,7 +63,6 @@
   ],
   "setup_title": "Materials and methods",
   "results_title": "Results",
-  "results_text": "A total of four sessions were tried; three were included in the final analysis. One session was not included due to near-complete electrode saturation, with 88.2% of samples railed at the amplifier's limit across all eight channels.\n\nTwo of three participants (P2, P3) showed the majority or all of their channels' dominant frequency shift into the 2–4 cpm range following the meal (7/8 and 8/8 channels respectively); participant P1 showed no channels in this range in either state (0/8). An increase in band power was not consistently demonstrated, and the postprandial band membership in P2 and P3 is not independently verified gastric physiology.",
   "lab_title": "My time at the Coleman Lab, Stanford University",
   "lab_caption": "[Photo caption]",
   "story": [
@@ -90,7 +84,7 @@
   ],
   "video_title": "Explainer video",
   "aim": "Aim: To test the feasibility of obtaining analyzable abdominal electrical signals using an eight-channel portable surface-biopotential recording device and to determine the presence or absence of spectral differences between the fasted and postprandial conditions.",
-  "methods_text": "This was an exploratory, one-session, within-participant study involving four attempted recordings from healthy adult volunteers. The data were collected prior to my involvement. Permission to use the pre-existing, de-identified EGG datasets was obtained from the Neural Interaction Lab (Coleman Lab) at Stanford University, and they were provided for independent analysis.\n\nThe measurement system consisted of an 8-channel Mentalab electrophysiological recorder with a shared reference electrode, disposable adhesive Ag/AgCl electrodes (3M Red Dot), a 3M Tegaderm transparent film base (15 × 20 cm), companion measurement software, and a laptop or phone to record and store. Alcohol wipes were used to clean the abdominal skin. Eight active electrodes were set up in a grid on a single piece of film, with a common reference electrode.\n\nEach retained participant underwent one continuous recording at 250 Hz per channel, reported to last 100–176 minutes.",
+  "methods_text": "The data was collected prior to my involvement. Permission to use the pre-existing, de-identified EGG datasets was obtained from the Neural Interaction Lab (Coleman Lab) at Stanford University, and the data was provided for independent analysis.\n\nThe measurement system consisted of an 8-channel Mentalab electrophysiological recorder with a shared reference electrode, disposable adhesive Ag/AgCl electrodes (3M Red Dot), a 3M Tegaderm transparent film base (15 × 20 cm), companion measurement software, and a laptop or phone to record and store. Alcohol wipes were used to clean the abdominal skin. Eight active electrodes were set up in a grid on a single piece of film, with a common reference electrode.\n\nEach retained participant underwent one continuous recording at 250 Hz per channel, reported to last 100–176 minutes.",
   "protocol": [
     {
       "title": "Fasted baseline",
@@ -150,6 +144,32 @@
       "after": "3.2",
       "channels": "8/8",
       "ratio": "0.5–1.6×"
+    }
+  ],
+  "results_blocks": [
+    {
+      "heading": "What was analyzed",
+      "text": "Four sessions were tried and three were analyzed. The fourth was left out because 88.2% of its samples were saturated across all eight channels: the signal had hit the amplifier's limit."
+    },
+    {
+      "heading": "How to read the numbers",
+      "text": "The peak (dominant) frequency is the strongest rhythm in a recording, in cycles per minute (cpm). The stomach's slow wave is commonly near 3 cpm, so the band of interest is 2–4 cpm.\n\nThe power ratio compares power in that band after the meal with power before it. Above 1× means more power after eating; below 1× means less."
+    },
+    {
+      "heading": "Participant P2",
+      "text": "The peak moved from 0.8–1.0 cpm while fasted to 1.8–2.8 cpm after the meal, with 7 of 8 channels inside the band. Power rose on every channel, 2.6 to 4.0 times."
+    },
+    {
+      "heading": "Participant P3",
+      "text": "The peak moved from 0.8 cpm to 3.2 cpm on all 8 channels. The change in power was mixed, from 0.5 to 1.6 times."
+    },
+    {
+      "heading": "Participant P1",
+      "text": "The peak stayed below 2 cpm both before (1.0–1.6) and after the meal (1.2–1.8), so no channel entered the band. Power was lower after the meal on 7 of 8 channels."
+    },
+    {
+      "heading": "What it means",
+      "text": "The recorder gave analyzable signals in three sessions, and two participants showed a shift into the 2–4 cpm band after eating. More power after the meal, as the hypothesis predicted, was seen consistently only in P2.\n\nThe postprandial band membership in P2 and P3 is not independently verified gastric physiology."
     }
   ]
 }
