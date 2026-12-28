@@ -46,30 +46,13 @@ collections:
               - { name: photo, label: Photo, widget: image }
               - { name: description, label: Description, widget: text }
       - name: press
-        label: Press
+        label: Press and recognition
         file: content/press.json
         format: json
         fields:
           - name: items
-            label: Press
-            label_singular: Press item
-            widget: list
-            add_to_top: true
-            summary: "{{fields.title}}"
-            thumbnail: photo
-            hint: The top item shows first. Drag to reorder.
-            fields:
-              - { name: title, label: Title, widget: string }
-              - { name: photo, label: Photo, widget: image }
-              - { name: description, label: Description, widget: text }
-      - name: recognition
-        label: Recognition
-        file: content/recognition.json
-        format: json
-        fields:
-          - name: items
-            label: Recognition
-            label_singular: Recognition
+            label: Press and recognition
+            label_singular: Item
             widget: list
             add_to_top: true
             summary: "{{fields.title}}"

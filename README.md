@@ -10,4 +10,4 @@ Repository **Settings → Pages → Build and deployment**: choose **Deploy from
 
 1. Open https://saraideshmukh7.github.io/awardspage/admin/
 2. Choose **Sign In Using Access Token**. The token needs access to the `awardspage` repository with **Contents: Read and write**.
-3. Pick **Awards**, **Press** or **Recognition**, add a title, photo and description, then **Save**.
+3. Pick **Awards** or **Press and recognition**, add a title, photo and description, then **Save**.
