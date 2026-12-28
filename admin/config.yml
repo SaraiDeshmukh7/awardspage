@@ -1,0 +1,81 @@
+# Editor for the awards page (Sveltia CMS)
+# Open <your site>/admin/ and choose "Sign In Using Access Token".
+# Every save commits to main; GitHub Pages republishes in about a minute.
+
+backend:
+  name: github
+  repo: SaraiDeshmukh7/awardspage
+  branch: main
+
+media_folder: images/uploads
+public_folder: /images/uploads
+
+media_libraries:
+  default:
+    config:
+      max_file_size: 15000000
+      slugify_filename: true
+      transformations:
+        raster_image:
+          format: webp
+          quality: 82
+          width: 1600
+          height: 1600
+
+collections:
+  - name: page
+    label: Awards page
+    editor:
+      preview: false
+    files:
+      - name: awards
+        label: Awards
+        file: content/awards.json
+        format: json
+        fields:
+          - name: items
+            label: Awards
+            label_singular: Award
+            widget: list
+            add_to_top: true
+            summary: "{{fields.title}}"
+            thumbnail: photo
+            hint: The top item shows first. Drag to reorder.
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: photo, label: Photo, widget: image }
+              - { name: description, label: Description, widget: text }
+      - name: press
+        label: Press
+        file: content/press.json
+        format: json
+        fields:
+          - name: items
+            label: Press
+            label_singular: Press item
+            widget: list
+            add_to_top: true
+            summary: "{{fields.title}}"
+            thumbnail: photo
+            hint: The top item shows first. Drag to reorder.
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: photo, label: Photo, widget: image }
+              - { name: description, label: Description, widget: text }
+      - name: recognition
+        label: Recognition
+        file: content/recognition.json
+        format: json
+        fields:
+          - name: items
+            label: Recognition
+            label_singular: Recognition
+            widget: list
+            add_to_top: true
+            summary: "{{fields.title}}"
+            thumbnail: photo
+            hint: The top item shows first. Drag to reorder.
+            fields:
+              - { name: title, label: Title, widget: string }
+              - { name: photo, label: Photo, widget: image }
+              - { name: description, label: Description, widget: text }
