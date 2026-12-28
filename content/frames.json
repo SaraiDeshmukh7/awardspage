@@ -1,3 +1,10 @@
 {
-  "testimonials": []
+  "shops_live": 1,
+  "testimonials": [
+    {
+      "photo": "",
+      "text": "",
+      "name": ""
+    }
+  ]
 }
