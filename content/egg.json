@@ -1,0 +1,93 @@
+{
+  "badge": "Accepted for INSEF National Fair",
+  "title": "Listening to the stomach",
+  "tagline": "Can a portable eight-channel recorder pick up the stomach's slow electrical rhythm before and after a meal?",
+  "video_url": "",
+  "video_caption": "My explainer video",
+  "story": [
+    {
+      "label": "Entry 01",
+      "heading": "Arriving at Stanford",
+      "text": "[Write here: why you went, what the first days felt like.]",
+      "caption": "[Photo caption]"
+    },
+    {
+      "label": "Entry 02",
+      "heading": "Where the idea started",
+      "text": "[Write here: what made you curious about the stomach's signals.]",
+      "caption": "[Photo caption]"
+    },
+    {
+      "label": "Entry 03",
+      "heading": "What I took home",
+      "text": "[Write here: a moment, a person or a lesson that stayed with you.]",
+      "caption": "[Photo caption]"
+    }
+  ],
+  "question_text": "Your stomach produces a slow electrical rhythm, commonly about three waves a minute. Electrogastrography (EGG) listens for it through electrodes on the skin. The signal is tiny and easily disturbed by breathing and movement, so my first question was whether I could record something usable at all.",
+  "method": [
+    {
+      "title": "Fast",
+      "text": "About 30 minutes of fasted recording."
+    },
+    {
+      "title": "Eat",
+      "text": "A meal. This stretch is left out of the comparison because eating adds movement."
+    },
+    {
+      "title": "Record",
+      "text": "About 60 minutes after the meal, on 8 channels at 250 samples per second."
+    },
+    {
+      "title": "Clean",
+      "text": "Check for clipping, downsample to 10 Hz and keep 0.015 to 0.15 Hz."
+    },
+    {
+      "title": "Compare",
+      "text": "Welch power spectra, fasted against fed."
+    }
+  ],
+  "setup": [
+    {
+      "image": "/images/uploads/egg-setup.webp",
+      "caption": "The Mentalab Explore recorder, lead wires and 3M Red Dot electrodes before placement."
+    },
+    {
+      "image": "/images/uploads/egg-diagram.webp",
+      "caption": "Electrode layout (illustrative; exact on-body positions were not recorded)."
+    }
+  ],
+  "results": [
+    {
+      "number": "3 of 4",
+      "text": "sessions gave usable recordings"
+    },
+    {
+      "number": "2 of 3",
+      "text": "participants shifted into the 2 to 4 waves-a-minute range after eating"
+    },
+    {
+      "number": "8",
+      "text": "channels recorded at once"
+    }
+  ],
+  "graphs": [
+    {
+      "image": "/images/uploads/egg-signal.webp",
+      "title": "Raw and filtered signal",
+      "caption": "Participant 2, channel 1. Green is fasted, grey is the meal, orange is after eating."
+    },
+    {
+      "image": "/images/uploads/egg-spectra.webp",
+      "title": "Fasted and fed spectra",
+      "caption": "Average across channels for each participant. The grey band is 2 to 4 waves a minute."
+    },
+    {
+      "image": "/images/uploads/egg-heatmaps.webp",
+      "title": "Channel by channel",
+      "caption": "Peak frequency, power ratio and usable data for every participant and channel."
+    }
+  ],
+  "caveat": "This is an early feasibility study with three participants, one session each, and no reference instrument. It cannot prove that the peaks came from the stomach, and it is not a medical test. Power after the meal did not rise consistently.",
+  "next": "Fix the electrode placement template, measure contact impedance and motion, repeat sessions for each person and compare against an established EGG system."
+}
