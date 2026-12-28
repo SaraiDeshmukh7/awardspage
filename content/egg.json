@@ -1,48 +1,26 @@
 {
   "badge": "Accepted for INSEF National Fair",
   "title": "Feasibility of an Eight-Channel Portable Electrogastrography System for Measuring Fasted and Postprandial Gastric Electrical Activity",
-  "tagline": "An exploratory study by Sarai Deshmukh",
-  "video_url": "",
-  "method": [
-    {
-      "title": "Fast",
-      "text": "About 30 minutes of fasted recording."
-    },
-    {
-      "title": "Eat",
-      "text": "A meal. This stretch is left out of the comparison because eating adds movement."
-    },
-    {
-      "title": "Record",
-      "text": "About 60 minutes after the meal, on 8 channels at 250 samples per second."
-    },
-    {
-      "title": "Clean",
-      "text": "Check for clipping, downsample to 10 Hz and keep 0.015 to 0.15 Hz."
-    },
-    {
-      "title": "Compare",
-      "text": "Welch power spectra, fasted against fed."
-    }
-  ],
+  "tagline": "An exploratory study by Sarai Deshmukh, using data from the Neural Interaction Lab (Coleman Lab), Stanford University",
+  "video_url": "https://www.canva.com/design/DAHXt_XeNUE/EyOSPp-dqyT4l_zOGJsHyQ/watch",
   "setup": [
     {
       "image": "/images/uploads/egg-setup.webp",
-      "caption": "The Mentalab Explore recorder, lead wires and 3M Red Dot electrodes before placement."
+      "caption": "Eight-channel Mentalab Explore ExG recorder, lead wires and pre-gelled 3M Red Dot electrodes, shown prior to placement."
     },
     {
       "image": "/images/uploads/egg-diagram.webp",
-      "caption": "Electrode layout (illustrative; exact on-body positions were not recorded)."
+      "caption": "Schematic of the eight-channel abdominal electrode placement and recording setup (illustrative; exact on-body coordinates were not recorded)."
     }
   ],
   "results": [
     {
       "number": "3 of 4",
-      "text": "sessions gave usable recordings"
+      "text": "sessions gave analyzable data"
     },
     {
       "number": "2 of 3",
-      "text": "participants shifted into the 2 to 4 waves-a-minute range after eating"
+      "text": "participants showed post-meal peaks in the 2–4 cpm band"
     },
     {
       "number": "8",
@@ -53,44 +31,44 @@
     {
       "image": "/images/uploads/egg-signal.webp",
       "title": "Raw and filtered signal",
-      "caption": "Participant 2, channel 1. Green is fasted, grey is the meal, orange is after eating."
+      "caption": "Example from participant P2, channel 1: raw and 0.015–0.15 Hz filtered signals. Shading identifies the fasted, excluded meal and postprandial intervals."
     },
     {
       "image": "/images/uploads/egg-spectra.webp",
       "title": "Fasted and fed spectra",
-      "caption": "Average across channels for each participant. The grey band is 2 to 4 waves a minute."
+      "caption": "Mean fasted vs. postprandial power spectra across channels, by participant, with min–max range shaded. Gray band = 2–4 cpm gastric slow-wave range."
     },
     {
       "image": "/images/uploads/egg-heatmaps.webp",
       "title": "Channel by channel",
-      "caption": "Peak frequency, power ratio and usable data for every participant and channel."
+      "caption": "(a) Fasted dominant frequency; (b) postprandial dominant frequency; (c) postprandial-to-fasted band-power ratio; (d) usable data under the clipping screen."
     }
   ],
   "question_title": "Research question",
-  "research_question": "Can an eight-channel portable surface biopotential recorder obtain analyzable abdominal electrical signals, and do their frequency spectra differ between the fasted state and after a meal?",
-  "hypothesis": "Hypothesis: after a standardized meal there will be more power in the gastric slow-wave band (2 to 4 cycles a minute) and a small shift in the dominant frequency.",
+  "research_question": "Can a portable 8-channel recorder obtain analyzable abdominal signals before and after a meal?",
+  "hypothesis": "Hypothesis: After the standardized caloric meal, there will be more power in the gastric slow-wave band and a relatively small frequency shift in the dominant band (2–4 cpm). This is a hypothesis for feasibility only and is not diagnostically related.",
   "research_title": "The research",
   "research": [
     {
-      "heading": "Why the stomach",
-      "text": "The stomach makes rhythmic electrical waves, called slow waves, that organise the timing and direction of its activity. In adults they usually repeat about three times a minute.\n\nElectrogastrography (EGG) picks up these low-frequency signals with electrodes on the skin of the abdomen, so nothing has to go inside the body. An EGG trace shows rhythm. It does not directly measure how hard the stomach contracts, how fast it empties or how digestion is going."
+      "heading": "Introduction",
+      "text": "The stomach generates rhythmic electrical slow waves that organize the timing and direction of gastric activation. In adults, their dominant frequency is commonly near three cycles per minute (cpm). Cutaneous electrogastrography (EGG) records low-frequency potentials from electrodes placed on the abdominal skin and offers a noninvasive way to observe activity in this range.\n\nThe slow wave sets a timing framework for motility; an EGG trace does not directly measure contraction strength, gastric emptying, digestion, or disease."
     },
     {
-      "heading": "Why it is hard",
-      "text": "The signal that reaches the skin is tiny. Breathing, body movement, muscle activity, a loose electrode or slow baseline drift can all bury it or imitate it. A clear record of what was kept, what was thrown away and why matters as much as the result itself."
+      "heading": "The challenge",
+      "text": "The small skin potential and the interference caused by breathing, body movement, muscle activity, electrode contact change and baseline drift make it difficult to obtain reliable EGG acquisition."
     },
     {
-      "heading": "What I set up",
-      "text": "I used an eight-channel Mentalab Explore recorder with pre-gelled 3M Red Dot electrodes arranged on a sheet of Tegaderm film, all sharing one reference. Eight channels show whether a rhythm appears across several positions and make a badly connected channel easier to spot.\n\nThe contribution is in how the pieces fit together: portable hardware, a meal-based protocol, checks on every channel and an analysis whose steps can be inspected."
+      "heading": "Why eight channels",
+      "text": "Eight abdominal channels can indicate if a spectral feature is heard at all from the various recording positions, and can show individual channels with obvious clipping or unstable contact. They are correlated measurements from the same person, though, and have many sources of artifact in common, including the shared reference electrode."
     },
     {
-      "heading": "How I analysed it",
-      "text": "Signals were recorded at 250 samples per second. Each recording was screened for clipping (the amplifier hitting its limit), reduced to 10 samples per second and filtered to keep 0.015 to 0.15 Hz, which is 0.9 to 9 cycles a minute. Welch power spectral density then showed which frequencies were strongest before and after the meal."
+      "heading": "Innovation",
+      "text": "The novelty is restricted to integration and evaluation of portable hardware, a meal-based protocol, multichannel quality assessment, and reproducible analysis. The work is not an invention of EGG, a discovery of the 2–4 cpm gastric band, a claim of superiority over clinical equipment, or a diagnostic capability."
     }
   ],
-  "setup_title": "Method and setup",
+  "setup_title": "Materials and methods",
   "results_title": "Results",
-  "results_text": "Of four attempted sessions, three were kept; one was set aside because 88.2% of its samples were saturated. After the meal, the dominant frequency fell in the 2 to 4 cycles-a-minute band in 7 of 8 channels for one participant and 8 of 8 for another, but in none for the third.\n\nThe change in power after the meal varied between people, so a rise was not consistently shown. With three participants and no reference instrument, the study shows that these signals can be recorded and analysed, not that the peaks come from the stomach.",
+  "results_text": "A total of four sessions were tried; three were included in the final analysis. One session was not included due to near-complete electrode saturation, with 88.2% of samples railed at the amplifier's limit across all eight channels.\n\nTwo of three participants (P2, P3) showed the majority or all of their channels' dominant frequency shift into the 2–4 cpm range following the meal (7/8 and 8/8 channels respectively); participant P1 showed no channels in this range in either state (0/8). An increase in band power was not consistently demonstrated, and the postprandial band membership in P2 and P3 is not independently verified gastric physiology.",
   "lab_title": "My time at the Coleman Lab, Stanford University",
   "lab_caption": "[Photo caption]",
   "story": [
@@ -110,5 +88,68 @@
       "text": "[Write here: a moment, a person or a lesson that stayed with you.]"
     }
   ],
-  "video_title": "Explainer video"
+  "video_title": "Explainer video",
+  "aim": "Aim: To test the feasibility of obtaining analyzable abdominal electrical signals using an eight-channel portable surface-biopotential recording device and to determine the presence or absence of spectral differences between the fasted and postprandial conditions.",
+  "methods_text": "This was an exploratory, one-session, within-participant study involving four attempted recordings from healthy adult volunteers. The data were collected prior to my involvement. Permission to use the pre-existing, de-identified EGG datasets was obtained from the Neural Interaction Lab (Coleman Lab) at Stanford University, and they were provided for independent analysis.\n\nThe measurement system consisted of an 8-channel Mentalab electrophysiological recorder with a shared reference electrode, disposable adhesive Ag/AgCl electrodes (3M Red Dot), a 3M Tegaderm transparent film base (15 × 20 cm), companion measurement software, and a laptop or phone to record and store. Alcohol wipes were used to clean the abdominal skin. Eight active electrodes were set up in a grid on a single piece of film, with a common reference electrode.\n\nEach retained participant underwent one continuous recording at 250 Hz per channel, reported to last 100–176 minutes.",
+  "protocol": [
+    {
+      "title": "Fasted baseline",
+      "text": "Approximately 30 minutes, after electrode placement."
+    },
+    {
+      "title": "Meal",
+      "text": "Excluded from the spectral comparison because eating can introduce movement and muscle activity."
+    },
+    {
+      "title": "Postprandial",
+      "text": "An approximately 60-minute interval, used for comparison with the fasted baseline."
+    }
+  ],
+  "analysis_title": "Data analysis",
+  "analysis": [
+    {
+      "title": "Saturation screening",
+      "text": "For each channel and each fasted or postprandial interval, samples at or beyond ±350,000 raw units were identified as clipped, based on the observed ceiling in this dataset. An interval containing over 5% clipped samples was discarded for that channel."
+    },
+    {
+      "title": "Anti-aliased decimation",
+      "text": "The signals recorded at 250 Hz were downsampled to 10 Hz with a zero-phase IIR decimation filter, implemented by SciPy, which applies a low-pass anti-aliasing filter before decimation."
+    },
+    {
+      "title": "Band-pass filtering",
+      "text": "A fourth-order zero-phase Butterworth band-pass filter selected 0.015–0.15 Hz (0.9–9 cpm). This passband includes frequencies below and above the 2–4 cpm band; filtering alone does not identify gastric activity."
+    },
+    {
+      "title": "Welch power spectral density",
+      "text": "Five-minute segments with 50% overlap. Each 10 Hz segment contains 3000 samples, with a nominal bin spacing of about 0.0033 Hz (0.2 cpm)."
+    },
+    {
+      "title": "Outcome measures",
+      "text": "The spectra were used to describe the dominant frequency, the number of postprandial channels peaking in the 2–4 cpm band, and the postprandial-to-fasted power ratios."
+    }
+  ],
+  "analysis_text": "The unit of analysis was the participant (n = 3 retained). Counts of channels within the 2–4 cpm band and ranges of power ratios are descriptive; eight channels from one participant do not constitute eight independent observations. No population-level significance test was appropriate.\n\nAll analysis was conducted offline using Python (pandas, NumPy, SciPy).",
+  "table": [
+    {
+      "id": "P1",
+      "fasted": "1.0–1.6",
+      "after": "1.2–1.8",
+      "channels": "0/8",
+      "ratio": "0.3–1.1×"
+    },
+    {
+      "id": "P2",
+      "fasted": "0.8–1.0",
+      "after": "1.8–2.8",
+      "channels": "7/8",
+      "ratio": "2.6–4.0×"
+    },
+    {
+      "id": "P3",
+      "fasted": "0.8",
+      "after": "3.2",
+      "channels": "8/8",
+      "ratio": "0.5–1.6×"
+    }
+  ]
 }

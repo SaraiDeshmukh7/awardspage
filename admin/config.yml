@@ -74,9 +74,10 @@ collections:
         fields:
           - { name: badge, label: Badge above the title, widget: string, required: false }
           - { name: title, label: Title, widget: text }
-          - { name: tagline, label: Line under the title, widget: string, required: false }
+          - { name: tagline, label: Line under the title, widget: text, required: false }
           - { name: question_title, label: Section 1 title, widget: string, required: false }
           - { name: research_question, label: Research question, widget: text, required: false }
+          - { name: aim, label: Aim, widget: text, required: false }
           - { name: hypothesis, label: Hypothesis, widget: text, required: false }
           - { name: research_title, label: Section 2 title, widget: string, required: false }
           - name: research
@@ -88,8 +89,9 @@ collections:
               - { name: heading, label: Heading, widget: string, required: false }
               - { name: text, label: Text, widget: text, required: false }
           - { name: setup_title, label: Section 3 title, widget: string, required: false }
-          - name: method
-            label: Method steps
+          - { name: methods_text, label: Materials and methods text, widget: text, required: false }
+          - name: protocol
+            label: Recording protocol steps
             label_singular: Step
             widget: list
             summary: "{{fields.title}}"
@@ -105,7 +107,17 @@ collections:
             fields:
               - { name: image, label: Photo, widget: image, required: false }
               - { name: caption, label: Caption, widget: string, required: false }
-          - { name: results_title, label: Section 4 title, widget: string, required: false }
+          - { name: analysis_title, label: Section 4 title, widget: string, required: false }
+          - name: analysis
+            label: Data analysis steps
+            label_singular: Step
+            widget: list
+            summary: "{{fields.title}}"
+            fields:
+              - { name: title, label: Title, widget: string, required: false }
+              - { name: text, label: Text, widget: text, required: false }
+          - { name: analysis_text, label: Analysis plan text, widget: text, required: false }
+          - { name: results_title, label: Section 5 title, widget: string, required: false }
           - name: results
             label: Headline numbers
             label_singular: Number
@@ -115,6 +127,17 @@ collections:
               - { name: number, label: Number, widget: string, required: false }
               - { name: text, label: Words after it, widget: string, required: false }
           - { name: results_text, label: Results in words, widget: text, required: false }
+          - name: table
+            label: Results table rows
+            label_singular: Row
+            widget: list
+            summary: "{{fields.id}}"
+            fields:
+              - { name: id, label: Participant, widget: string, required: false }
+              - { name: fasted, label: Fasted peak (cpm), widget: string, required: false }
+              - { name: after, label: After-meal peak (cpm), widget: string, required: false }
+              - { name: channels, label: Channels in 2-4 cpm, widget: string, required: false }
+              - { name: ratio, label: Power ratio, widget: string, required: false }
           - name: graphs
             label: Graphs
             label_singular: Graph
@@ -125,7 +148,7 @@ collections:
               - { name: image, label: Graph, widget: image, required: false }
               - { name: title, label: Title, widget: string, required: false }
               - { name: caption, label: Caption, widget: text, required: false }
-          - { name: lab_title, label: Section 5 title (lab), widget: string, required: false }
+          - { name: lab_title, label: Section 6 title (lab), widget: string, required: false }
           - { name: lab_photo, label: Lab photo, widget: image, required: false }
           - { name: lab_caption, label: Photo caption, widget: string, required: false }
           - name: story
@@ -137,10 +160,10 @@ collections:
               - { name: label, label: Small title (e.g. Entry 01), widget: string, required: false }
               - { name: heading, label: Entry title, widget: string, required: false }
               - { name: text, label: Text, widget: text, required: false }
-          - { name: video_title, label: Section 6 title (video), widget: string, required: false }
+          - { name: video_title, label: Section 7 title (video), widget: string, required: false }
           - name: video_url
             label: Explainer video link
             widget: string
             required: false
-            hint: Use a VIEW-ONLY link (Canva public view link, YouTube or Google Drive). Never an edit link.
-            pattern: ['^(?!.*/edit).*$', 'That is an edit link. Use a view-only link.']
+            hint: A Canva link ending in /watch or /view, or a YouTube or Google Drive link.
+            pattern: ['^(?!.*/edit).*$', 'Change /edit at the end to /watch, and check that visitors can only view.']
