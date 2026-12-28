@@ -7,11 +7,11 @@
 <meta name="description" content="Awards, press and recognition: Sarai Deshmukh.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&family=Inter:wght@300;400;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Abril+Fatface&display=swap" rel="stylesheet">
 <style>
   :root { --green:#008566; --mint:#BCE4D9; --coral:#FF5E45; --deep:#1F4D40; --display:'Abril Fatface', Georgia, serif; }
   *, *::before, *::after { box-sizing:border-box; }
-  body { margin:0; background:#fff; color:var(--green); font:400 17px/1.55 Inter, Helvetica, Arial, sans-serif; }
+  body { margin:0; background:#fff; color:var(--green); font:300 17px/1.6 'Helvetica Neue', Helvetica, Arial, sans-serif; }
   .wrap { max-width:1040px; margin:0 auto; padding-inline:28px; }
   :focus-visible { outline:3px solid var(--coral); outline-offset:3px; }
   h1, h2 { font-family:var(--display); font-weight:400; margin:0; line-height:1.12; }
@@ -20,16 +20,19 @@
   h1 { margin-top:44px; font-size:clamp(2.8rem,7vw,5rem); max-width:12em; text-wrap:balance; }
   main { padding-block:28px 56px; }
   .filters { display:flex; flex-wrap:wrap; gap:10px; margin-bottom:28px; }
-  .filters button { font:inherit; font-size:1rem; cursor:pointer; min-height:44px; padding:8px 22px; border-radius:30px; border:1.5px solid var(--green); background:#fff; color:var(--green); }
+  .filters button { font-family:inherit; font-weight:300; font-size:16px; cursor:pointer; min-width:160px; height:42px; padding:0 24px; border-radius:20px; border:1px solid var(--green); background:#fff; color:var(--green); transition:border-color .4s, background-color .4s, color .4s; }
   .filters button[aria-pressed="true"] { background:var(--green); color:#fff; }
-  .grid { display:grid; grid-template-columns:repeat(auto-fill,minmax(min(300px,100%),1fr)); gap:22px; }
+  @media (hover:hover) {
+    .filters button:hover { background:var(--green); color:#fff; }
+    .filters button[aria-pressed="true"]:hover { background:#fff; color:var(--green); }
+  }
+  .grid { display:flex; flex-direction:column; gap:22px; }
   .grid[hidden] { display:none; }
-  figure { margin:0; background:var(--mint); border-radius:22px; overflow:hidden; }
-  .shot { display:block; background:#E8F5F0; }
+  .entry { display:grid; grid-template-columns:minmax(0,2fr) minmax(0,3fr); gap:32px; background:var(--mint); border-radius:22px; padding:22px; }
+  .shot { display:block; background:#E8F5F0; border-radius:14px; overflow:hidden; }
   .shot img { display:block; width:100%; aspect-ratio:4/3; object-fit:contain; }
-  figcaption { padding:16px 20px 20px; }
-  h2 { font-size:1.35rem; }
-  figcaption p { margin:6px 0 0; color:var(--deep); font-size:.97rem; white-space:pre-line; }
+  h2 { font-size:1.35rem; margin-top:14px; overflow-wrap:anywhere; }
+  .desc { margin:0; color:var(--deep); white-space:pre-line; overflow-wrap:anywhere; }
   .empty { margin:0; }
   footer { border-top:1.5px solid var(--green); }
   footer .wrap { padding-block:22px 32px; font-size:.9rem; }
@@ -39,9 +42,12 @@
     header { border-radius:0 0 0 64px; padding:22px 0 34px; }
     h1 { font-size:2.5rem; margin-top:28px; }
     .filters { gap:8px; margin-bottom:20px; }
-    .filters button { font-size:.92rem; padding:8px 16px; }
-    .grid { gap:16px; }
-    h2 { font-size:1.2rem; }
+    .filters button { min-width:0; font-size:15px; padding:0 20px; }
+    .grid { gap:14px; }
+    .entry { grid-template-columns:minmax(0,1fr) minmax(0,1fr); gap:14px; padding:12px; border-radius:18px; }
+    .shot { border-radius:10px; }
+    h2 { font-size:1.05rem; margin-top:8px; }
+    .desc { font-size:.9rem; line-height:1.5; }
   }
 </style>
 </head>
@@ -69,10 +75,12 @@ const src = p => /^https?:/.test(p) ? p : String(p).replace(/^\/+/, '');
   const data = await fetch('content/' + name + '.json', { cache: 'no-cache' }).then(r => r.ok ? r.json() : null).catch(() => null);
   const items = (data?.items || []).filter(x => x?.title);
   if (!items.length) { grid.append(el('p', { className: 'empty', textContent: 'Coming soon.' })); return; }
-  items.forEach(x => grid.append(el('figure', {},
-    x.photo && el('a', { className: 'shot', href: src(x.photo), target: '_blank', rel: 'noopener' },
-      el('img', { src: src(x.photo), alt: x.title, loading: 'lazy' })),
-    el('figcaption', {}, el('h2', { textContent: x.title }), x.description && el('p', { textContent: x.description })))));
+  items.forEach(x => grid.append(el('article', { className: 'entry' },
+    el('div', {},
+      x.photo && el('a', { className: 'shot', href: src(x.photo), target: '_blank', rel: 'noopener' },
+        el('img', { src: src(x.photo), alt: x.title, loading: 'lazy' })),
+      el('h2', { textContent: x.title })),
+    el('p', { className: 'desc', textContent: x.description || '' }))));
 });
 const buttons = document.querySelectorAll('.filters button');
 buttons.forEach(b => b.addEventListener('click', () => buttons.forEach(o => {
