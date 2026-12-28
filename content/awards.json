@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "title": "Sample award 1",
+      "photo": "/images/uploads/sample-awards.webp",
+      "description": "Dummy text. Replace this with your own description."
+    },
+    {
+      "title": "Sample award 2",
+      "photo": "/images/uploads/sample-awards.webp",
+      "description": "Dummy text. Replace this with your own description."
+    }
+  ]
 }

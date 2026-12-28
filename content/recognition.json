@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "title": "Sample recognition 1",
+      "photo": "/images/uploads/sample-recognition.webp",
+      "description": "Dummy text. Replace this with your own description."
+    },
+    {
+      "title": "Sample recognition 2",
+      "photo": "/images/uploads/sample-recognition.webp",
+      "description": "Dummy text. Replace this with your own description."
+    }
+  ]
 }

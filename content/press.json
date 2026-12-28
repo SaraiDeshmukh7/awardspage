@@ -1,3 +1,14 @@
 {
-  "items": []
+  "items": [
+    {
+      "title": "Sample press item 1",
+      "photo": "/images/uploads/sample-press.webp",
+      "description": "Dummy text. Replace this with your own description."
+    },
+    {
+      "title": "Sample press item 2",
+      "photo": "/images/uploads/sample-press.webp",
+      "description": "Dummy text. Replace this with your own description."
+    }
+  ]
 }
