@@ -1,14 +1,19 @@
 {
   "items": [
     {
-      "title": "Sample award 1",
-      "photo": "/images/uploads/sample-awards.webp",
-      "description": "Dummy text. Replace this with your own description."
+      "title": "CREST Gold Award",
+      "photo": "/images/uploads/whatsapp-image-2026-12-28-at-12.06.47.webp",
+      "description": "Developed an India-specific school carbon-footprint calculator to quantify greenhouse gas emissions across Scopes 1, 2 and 3, adapting international carbon accounting frameworks to the Indian school context. Conducted a comprehensive carbon audit at my school, calculating annual emissions of 211,042 kg CO₂e across a school year and identifying major emission sources. Compared the findings with carbon-footprint data from international schools to examine differences in emission patterns."
     },
     {
-      "title": "Sample award 2",
-      "photo": "/images/uploads/sample-awards.webp",
-      "description": "Dummy text. Replace this with your own description."
+      "title": "District-Wide Salutatorion – ICSE 10th Board Examinations",
+      "photo": "/images/uploads/whatsapp-image-2026-12-28-at-12.06.43.webp",
+      "description": "Achieved 2nd rank in the district in the ICSE Class 10 Board Examinations, with distinction across multiple subjects."
+    },
+    {
+      "title": "Silver Medal for Dr. Homi Bhabha Balvaidnyanik Competition",
+      "photo": "/images/uploads/whatsapp-image-2026-12-28-at-12.09.34.webp",
+      "description": "I cleared the written test, lab round, and final project round of India's multi-stage national science talent exam, competing among 40,000+ participants, and won the Silver Medal."
     }
   ]
 }
