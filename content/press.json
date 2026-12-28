@@ -1,24 +1,14 @@
 {
   "items": [
     {
-      "title": "Sample press item 1",
-      "photo": "/images/uploads/sample-press.webp",
-      "description": "Dummy text. Replace this with your own description."
+      "title": "Official Government Recognition for ReadFlow",
+      "photo": "/images/uploads/whatsapp-image-2026-12-28-at-12.11.20.webp",
+      "description": "Recognised and approved for workshops in government schools by the District Education Officer and Education Ministry."
     },
     {
-      "title": "Sample press item 2",
-      "photo": "/images/uploads/sample-press.webp",
-      "description": "Dummy text. Replace this with your own description."
-    },
-    {
-      "title": "Sample recognition 1",
-      "photo": "/images/uploads/sample-recognition.webp",
-      "description": "Dummy text. Replace this with your own description."
-    },
-    {
-      "title": "Sample recognition 2",
-      "photo": "/images/uploads/sample-recognition.webp",
-      "description": "Dummy text. Replace this with your own description."
+      "title": "ReadFlow in the press",
+      "photo": "/images/uploads/whatsapp-image-2026-12-28-at-12.11.20-1.webp",
+      "description": "Commendation for ReadFlow in the Dainik Bhaskar newspaper"
     }
   ]
 }
