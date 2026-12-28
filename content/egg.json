@@ -2,45 +2,9 @@
   "badge": "Accepted for INSEF National Fair",
   "title": "Feasibility of an Eight-Channel Portable Electrogastrography System for Measuring Fasted and Postprandial Gastric Electrical Activity",
   "tagline": "An exploratory study by Sarai Deshmukh, using data from the Neural Interaction Lab (Coleman Lab), Stanford University",
-  "video_url": "https://www.canva.com/design/DAHXt_XeNUE/EyOSPp-dqyT4l_zOGJsHyQ/watch",
-  "setup": [
-    {
-      "image": "/images/uploads/egg-setup.webp",
-      "caption": "Eight-channel Mentalab Explore ExG recorder, lead wires and pre-gelled 3M Red Dot electrodes, shown prior to placement."
-    },
-    {
-      "image": "/images/uploads/egg-diagram.webp",
-      "caption": "Schematic of the eight-channel abdominal electrode placement and recording setup (illustrative; exact on-body coordinates were not recorded)."
-    }
-  ],
-  "results": [
-    {
-      "number": "3 of 4",
-      "text": "sessions gave analyzable data"
-    },
-    {
-      "number": "2 of 3",
-      "text": "participants showed post-meal peaks in the 2–4 cpm band"
-    },
-    {
-      "number": "8",
-      "text": "channels recorded at once"
-    }
-  ],
-  "graphs": [
-    {
-      "image": "/images/uploads/egg-signal.webp",
-      "title": "Raw and filtered signal",
-      "caption": "Participant P2, channel 1. Top: the raw signal, which drifts slowly. Bottom: what is left after band-pass filtering. Green is fasted, grey is the meal and orange is after it. The large bursts during the meal are movement artifact, which is why that interval was excluded."
-    },
-    {
-      "image": "/images/uploads/egg-spectra.webp",
-      "title": "Fasted and fed spectra",
-      "caption": "One panel per participant. Green is fasted, orange is after the meal, and a higher line means more power at that frequency. The grey strip is 2–4 cpm (0.033–0.067 Hz). P2 and P3 show an orange bump inside the strip; P1 does not."
-    }
-  ],
   "question_title": "Research question",
   "research_question": "Can a portable 8-channel recorder obtain analyzable abdominal signals before and after a meal?",
+  "aim": "Aim: To test the feasibility of obtaining analyzable abdominal electrical signals using an eight-channel portable surface-biopotential recording device and to determine the presence or absence of spectral differences between the fasted and postprandial conditions.",
   "hypothesis": "Hypothesis: After the standardized caloric meal, there will be more power in the gastric slow-wave band and a relatively small frequency shift in the dominant band (2–4 cpm). This is a hypothesis for feasibility only and is not diagnostically related.",
   "research_title": "The research",
   "research": [
@@ -62,25 +26,6 @@
     }
   ],
   "setup_title": "Materials and methods",
-  "results_title": "Results",
-  "lab_title": "My time at the Coleman Lab, Stanford University",
-  "lab_caption": "[Photo caption]",
-  "story": [
-    {
-      "label": "Entry 1",
-      "text": "[Write here: how you got there and what the first days felt like.]"
-    },
-    {
-      "label": "Entry 2",
-      "text": "[Write here: what made you curious about the stomach's signals.]"
-    },
-    {
-      "label": "Entry 3",
-      "text": "[Write here: a moment, a person or a lesson that stayed with you.]"
-    }
-  ],
-  "video_title": "Explainer video",
-  "aim": "Aim: To test the feasibility of obtaining analyzable abdominal electrical signals using an eight-channel portable surface-biopotential recording device and to determine the presence or absence of spectral differences between the fasted and postprandial conditions.",
   "methods_text": "The data was collected prior to my involvement. Permission to use the pre-existing, de-identified EGG datasets was obtained from the Neural Interaction Lab (Coleman Lab) at Stanford University, and the data was provided for independent analysis.\n\nThe measurement system consisted of an 8-channel Mentalab electrophysiological recorder with a shared reference electrode, disposable adhesive Ag/AgCl electrodes (3M Red Dot), a 3M Tegaderm transparent film base (15 × 20 cm), companion measurement software, and a laptop or phone to record and store. Alcohol wipes were used to clean the abdominal skin. Eight active electrodes were set up in a grid on a single piece of film, with a common reference electrode.\n\nEach retained participant underwent one continuous recording at 250 Hz per channel, reported to last 100–176 minutes.",
   "protocol": [
     {
@@ -94,6 +39,16 @@
     {
       "title": "Postprandial",
       "text": "An approximately 60-minute interval, used for comparison with the fasted baseline."
+    }
+  ],
+  "setup": [
+    {
+      "image": "/images/uploads/egg-setup.webp",
+      "caption": "Eight-channel Mentalab Explore ExG recorder, lead wires and pre-gelled 3M Red Dot electrodes, shown prior to placement."
+    },
+    {
+      "image": "/images/uploads/egg-diagram.webp",
+      "caption": "Schematic of the eight-channel abdominal electrode placement and recording setup (illustrative; exact on-body coordinates were not recorded)."
     }
   ],
   "analysis_title": "Data analysis",
@@ -120,6 +75,22 @@
     }
   ],
   "analysis_text": "The unit of analysis was the participant (n = 3 retained). Counts of channels within the 2–4 cpm band and ranges of power ratios are descriptive; eight channels from one participant do not constitute eight independent observations. No population-level significance test was appropriate.\n\nAll analysis was conducted offline using Python (pandas, NumPy, SciPy).",
+  "results_title": "Results",
+  "results": [
+    {
+      "number": "3 of 4",
+      "text": "sessions gave analyzable data"
+    },
+    {
+      "number": "2 of 3",
+      "text": "participants showed post-meal peaks in the 2–4 cpm band"
+    },
+    {
+      "number": "8",
+      "text": "channels recorded at once"
+    }
+  ],
+  "results_text": "Four sessions were tried and three were analyzed. The fourth was left out because 88.2% of its samples were saturated across all eight channels: the signal had hit the amplifier's limit. The peak (dominant) frequency is the strongest rhythm in a recording, in cycles per minute (cpm). The stomach's slow wave is commonly near 3 cpm, so the band of interest is 2–4 cpm. The power ratio compares power in that band after the meal with power before it. Above 1× means more power after eating; below 1× means less. For participant P2, the peak moved from 0.8–1.0 cpm while fasted to 1.8–2.8 cpm after the meal, with 7 of 8 channels inside the band. Power rose on every channel, 2.6 to 4.0 times. For participant P3, the peak moved from 0.8 cpm to 3.2 cpm on all 8 channels. The change in power was mixed, from 0.5 to 1.6 times. For participant P1, the peak stayed below 2 cpm both before (1.0–1.6) and after the meal (1.2–1.8), so no channel entered the band. Power was lower after the meal on 7 of 8 channels. The recorder gave analyzable signals in three sessions, and two participants showed a shift into the 2–4 cpm band after eating. More power after the meal, as the hypothesis predicted, was seen consistently only in P2. The postprandial band membership in P2 and P3 is not independently verified gastric physiology.",
   "table": [
     {
       "id": "P1",
@@ -143,7 +114,37 @@
       "ratio": "0.5–1.6×"
     }
   ],
-  "results_text": "Four sessions were tried and three were analyzed. The fourth was left out because 88.2% of its samples were saturated across all eight channels: the signal had hit the amplifier's limit. The peak (dominant) frequency is the strongest rhythm in a recording, in cycles per minute (cpm). The stomach's slow wave is commonly near 3 cpm, so the band of interest is 2–4 cpm. The power ratio compares power in that band after the meal with power before it. Above 1× means more power after eating; below 1× means less. For participant P2, the peak moved from 0.8–1.0 cpm while fasted to 1.8–2.8 cpm after the meal, with 7 of 8 channels inside the band. Power rose on every channel, 2.6 to 4.0 times. For participant P3, the peak moved from 0.8 cpm to 3.2 cpm on all 8 channels. The change in power was mixed, from 0.5 to 1.6 times. For participant P1, the peak stayed below 2 cpm both before (1.0–1.6) and after the meal (1.2–1.8), so no channel entered the band. Power was lower after the meal on 7 of 8 channels. The recorder gave analyzable signals in three sessions, and two participants showed a shift into the 2–4 cpm band after eating. More power after the meal, as the hypothesis predicted, was seen consistently only in P2. The postprandial band membership in P2 and P3 is not independently verified gastric physiology.",
+  "graphs": [
+    {
+      "image": "/images/uploads/egg-signal.webp",
+      "title": "Raw and filtered signal",
+      "caption": "Participant P2, channel 1. Top: the raw signal, which drifts slowly. Bottom: what is left after band-pass filtering. Green is fasted, grey is the meal and orange is after it. The large bursts during the meal are movement artifact, which is why that interval was excluded."
+    },
+    {
+      "image": "/images/uploads/egg-spectra.webp",
+      "title": "Fasted and fed spectra",
+      "caption": "One panel per participant. Green is fasted, orange is after the meal, and a higher line means more power at that frequency. The grey strip is 2–4 cpm (0.033–0.067 Hz). P2 and P3 show an orange bump inside the strip; P1 does not."
+    }
+  ],
   "conclusion_title": "Conclusion",
-  "conclusion": "The portable 8-channel recorder works: it gave analyzable abdominal signals before and after a meal in three of the four sessions. It can be used as a base for later research and education, protocol development and longer feasibility studies."
+  "conclusion": "The portable 8-channel recorder works: it gave analyzable abdominal signals before and after a meal in three of the four sessions. It can be used as a base for later research and education, protocol development and longer feasibility studies.",
+  "lab_title": "My time at the Coleman Lab, Stanford University",
+  "lab_photo": "/images/uploads/whatsapp-image-2026-12-28-at-14.23.10.webp",
+  "lab_caption": "With Dr. Coleman and Hassler",
+  "story": [
+    {
+      "label": "Entry 1",
+      "text": "During a summer program at Stanford, I wanted to see what biological research looked like beyond the classroom, so I started reaching out to labs. I eventually met Dr. Todd Coleman, who agreed to take me on for a seven-week internship at his lab."
+    },
+    {
+      "label": "Entry 2",
+      "text": " He connected me with Hassler, who became my mentor and introduced me to his research on portable EGG devices. I learned the recording setup, sat in on study discussions, and got a firsthand understanding of how biological data is collected."
+    },
+    {
+      "label": "Entry 3",
+      "text": "When I later shared an idea for this research, Hassler helped me access existing recordings for secondary analysis. This was my first real experience working in a research lab!"
+    }
+  ],
+  "video_title": "Explainer video",
+  "video_url": "https://www.canva.com/design/DAHXt_XeNUE/EyOSPp-dqyT4l_zOGJsHyQ/watch"
 }
